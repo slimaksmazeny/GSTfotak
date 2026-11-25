@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-16",
+ "updated": "2026-11-25",
  "tasks": [
   [
    "A",
@@ -137,9 +137,16 @@
   [
    "D",
    "nov",
-   "wait",
+   "done",
    "Tomáš",
-   "Objednávka LaskaKit (tlačítko, USB-C, kabel kamery, dráty, šrouby)"
+   "Objednávka LaskaKit (tlačítko červené, USB-C, kabel kamery Zero, Dupont F-F, úhlová lišta) – objednáno 25. 11."
+  ],
+  [
+   "D",
+   "nov",
+   "todo",
+   "Tomáš",
+   "Šrouby M2/M2.5 + 4× sloupek M2.5 20 mm (displej) – doma / železářství"
   ],
   [
    "D",
