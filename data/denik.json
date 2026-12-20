@@ -54,5 +54,12 @@
   "s": "done",
   "t": "Test e-ink displeje (Spectra 6)",
   "x": "HAT nasazen přímo na lištu Pi, SPI zapnuto (raspi-config). Ovladač je v repu Waveshare ve složce E-paper_Separate_Program/4inch_e-Paper_E (ne v hlavní RaspberryPi_JetsonNano). Demo epd_4in0e_test.py proběhlo bez chyby, všech 6 barev OK. Přidán skript software/scripts/foto_na_displej.py."
+ },
+ {
+  "d": "20. 12. 2026",
+  "w": "Tomáš + Claude",
+  "s": "done",
+  "t": "První fotka z kamery na e-ink displeji",
+  "x": "Skript foto_na_displej.py: rpicam-still → ořez 600x400 → sytost 1,6 / kontrast 1,2 → 6 barev Floyd–Steinberg → epd4in0e. Funguje, ostré, rastr viditelný, barvy trochu bledé (doladit v imaging/dither.py). Celý řetězec kamera → displej ověřen."
  }
 ]
