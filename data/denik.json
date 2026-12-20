@@ -40,5 +40,12 @@
   "s": "wait",
   "t": "Další krok: výroba DPS a první test HW",
   "x": "Gerbery zatím neodeslány do výroby. Plán: objednat JLCPCB, připravit SD kartu, test kamery, displeje a PiSugaru."
+ },
+ {
+  "d": "20. 12. 2026",
+  "w": "Tomáš + Claude",
+  "s": "done",
+  "t": "První zapnutí Pi + detekce kamery",
+  "x": "RPi OS Lite 64-bit přes Imager (hostname reframe, user cam, Wi-Fi, SSH). Camera Module 3 zapojena kabelem LaskaKit LA150110 (u Pi výztuha nahoru, u kamery konektor na zadní straně → kontakty k desce). SSH cam@reframe.local OK, rpicam-hello --list-cameras: imx708 4608x2592. Funguje."
  }
 ]

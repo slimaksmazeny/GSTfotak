@@ -151,9 +151,9 @@
   [
    "D",
    "nov",
-   "todo",
+   "done",
    "Tomáš",
-   "microSD karta 16–32 GB"
+   "microSD karta (Philips 32 GB)"
   ],
   [
    "E",
@@ -200,9 +200,16 @@
   [
    "F",
    "dec",
-   "todo",
+   "done",
    "Tomáš",
-   "Instalace RPi OS Lite + SSH"
+   "Instalace RPi OS Lite 64-bit + SSH (reframe.local, user cam) – 20. 12."
+  ],
+  [
+   "F",
+   "dec",
+   "done",
+   "Tomáš",
+   "První test kamery: rpicam-hello --list-cameras → imx708 detekována – 20. 12."
   ],
   [
    "F",
