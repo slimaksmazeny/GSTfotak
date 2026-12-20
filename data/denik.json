@@ -1,9 +1,44 @@
 [
  {
+  "d": "září 2026",
+  "w": "Tomáš + Gemini",
+  "s": "ok",
+  "t": "Výběr tématu",
+  "x": "Téma síťově ovládaný e-ink IoT fotoaparát na RPi Zero (inspirace reFrame). Typ práce F – konstrukční projekt. Žádost o vlastní téma odevzdána do 30. 9. 2026."
+ },
+ {
+  "d": "2. 10. 2026",
+  "w": "Tomáš",
+  "s": "ok",
+  "t": "Obhajoba tématu",
+  "x": "Krátká prezentace tématu před komisí (rozsah práce, pomůcky, předpoklady)."
+ },
+ {
+  "d": "říjen 2026",
+  "w": "Tomáš + Ing. Mikoláš",
+  "s": "ok",
+  "t": "Zadání a harmonogram",
+  "x": "Harmonogram schválen: prosinec HW, leden–únor SW, březen dokumentace. Vedoucí upozornil, že práce musí obsahovat vlastní DPS → zvolen napájecí a spoušťový modul (USB-C LaskaKit na kolících, RC filtr tlačítka, LED)."
+ },
+ {
+  "d": "16. 11. 2026",
+  "w": "Tomáš + Gemini",
+  "s": "ok",
+  "t": "DPS v1.0 → v1.1 → v1.2",
+  "x": "v1.0 (25×20 mm) měla 13 chyb DRC, v1.1 zvětšena na 32×26 mm a přetrasována, v1.2 dotažena v KiCadu: DRC 0/0, Gerbery. Starší verze doplněny do hardware/pcb/historie (20. 12.)."
+ },
+ {
   "d": "25. 11. 2026",
   "w": "Tomáš",
   "s": "ok",
   "t": "Objednány díly z LaskaKitu",
   "x": "Tlačítko 16 mm s červenou LED, USB-C adaptér LA150051, kabel kamery pro Pi Zero (17 cm), Dupont kabely F-F (levnější varianta), úhlová kolíková lišta. Rezistory, kondenzátory, šrouby a nářadí doma. Zbývá zajistit 4× sloupek M2.5 20 mm a šrouby M2 (kamera, DPS)."
+ },
+ {
+  "d": "20. 12. 2026",
+  "w": "Tomáš",
+  "s": "wait",
+  "t": "Další krok: výroba DPS a první test HW",
+  "x": "Gerbery zatím neodeslány do výroby. Plán: objednat JLCPCB, připravit SD kartu, test kamery, displeje a PiSugaru."
  }
 ]
