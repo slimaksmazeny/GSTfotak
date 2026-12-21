@@ -61,5 +61,12 @@
   "s": "done",
   "t": "První fotka z kamery na e-ink displeji",
   "x": "Skript foto_na_displej.py: rpicam-still → ořez 600x400 → sytost 1,6 / kontrast 1,2 → 6 barev Floyd–Steinberg → epd4in0e. Funguje, ostré, rastr viditelný, barvy trochu bledé (doladit v imaging/dither.py). Celý řetězec kamera → displej ověřen."
+ },
+ {
+  "d": "21. 12. 2026",
+  "w": "Tomáš + Claude",
+  "s": "wait",
+  "t": "Objednávka DPS v1.2 u JLCPCB",
+  "x": "5 ks, FR-4 1,6 mm, zelená, HASL (with lead), 2 vrstvy (návrh jednostranný, prokovené díry pro snazší pájení). Doprava Global Standard 10–12 prac. dní, odeslání ~23. 12. Cena po kupónu cca 7,20 € (vč. nového EU cla a poplatků). Čeká se na doručení."
  }
 ]
